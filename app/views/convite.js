@@ -139,16 +139,26 @@ function formularioDeCadastro(caixa, codigo, convite, pronto) {
  *
  * O que o servidor guarda continua sendo o identificador; um nome que falte
  * aqui aparece como veio, e não some.
+ *
+ * Mas "não some" não é o mesmo que "está bom": quem recebe o convite via a
+ * palavra solta `carrossel` onde devia ler o nome do módulo, e foi assim que o
+ * convite do Gabriel saiu — os quatro módulos criados depois desta tabela
+ * nunca foram acrescentados a ela. Módulo novo no shell pede uma linha aqui;
+ * é o preço de a porta de entrada não depender do app.
  */
 const TITULOS = {
   agenda: 'Agenda',
   apresentacoes: 'Apresentações',
+  carrossel: 'Carrossel Kadu Lins',
   compras: 'Compras',
   copywriter: 'Copywriter',
+  destino: 'Próximo Destino',
   eventos: 'Eventos',
   financas: 'Finanças',
+  frases: 'Frases com Foto Kadu',
   freela: 'Freela',
   mindmap: 'Mind maps',
+  rede: 'Rede',
   reunioes: 'Reuniões',
   rotina: 'Rotina',
   senhas: 'Senhas e acessos',
